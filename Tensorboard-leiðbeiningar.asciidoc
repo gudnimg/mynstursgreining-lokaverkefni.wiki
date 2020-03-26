@@ -4,6 +4,7 @@
 ### Lesefni
 
 * tf.summary: https://www.tensorflow.org/api_docs/python/tf/summary
+* Tensorboard in Notebooks: https://www.tensorflow.org/tensorboard/tensorboard_in_notebooks
 
 ### Einfalt dæmi úr Tensorflow documentation.
 
