@@ -1,4 +1,6 @@
-## Einfalt dæmi úr Tensorflow documentation.
+
+:toc:
+### Einfalt dæmi úr Tensorflow documentation.
 
 ```python
 # Load the TensorBoard notebook extension
