@@ -1,3 +1,5 @@
+## Einfalt dæmi úr Tensorflow documentation.
+
 ```python
 # Load the TensorBoard notebook extension
 %load_ext tensorboard
@@ -40,14 +42,14 @@ model.fit(x=x_train,
 %tensorboard --logdir /logs/fit
 ```
 
-Eftir að allur þessi kóði er keyrðu þá fær maður skilaboð sem lítur einhvernveginn svona út:
+Eftir að allur þessi kóði er keyrður þá fær maður skilaboð sem lítur einhvernveginn svona út:
 
 ----
 Reusing TensorBoard on port 6006 (pid 14032), started 0:07:15 ago. (Use '!kill 14032' to kill it.)
 ----
 
 
-Til þess að opna Tensorboard í þessu tilfelli skrifar maður localhost:6006 í vafra.
+Til þess að opna Tensorboard í þessu tilfelli skrifar maður **localhost:6006** í vafra.
 
 
 image::https://i.imgur.com/BA74ORi.png[...]
