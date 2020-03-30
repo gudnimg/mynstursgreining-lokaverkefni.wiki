@@ -1,6 +1,6 @@
-## [Uppsetning](Quick-start)	 
+### [Uppsetning](Quick-start)	 
 
-## [Skilningur á gögnum](Undestanding-the-data)	
+### [Skilningur á gögnum](Undestanding-the-data)	
 
-## [Forvinnsla](Forvinnsla)
+### [Forvinnsla](Forvinnsla)
 	
